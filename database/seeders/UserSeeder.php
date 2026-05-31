@@ -15,7 +15,7 @@ class UserSeeder extends Seeder
     {
         DB::table('users')->insert([
             'name' => 'Admin User',
-            'email' => 'admin@example.com',
+            'email' => 'admin@vahlamile.com',
             'password' => Hash::make('password123'), // make sure to hash the password
             'created_at' => now(),
             'updated_at' => now(),
